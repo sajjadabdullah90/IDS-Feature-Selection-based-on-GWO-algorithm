@@ -1,0 +1,26 @@
+# Local datasets
+data/*
+!data/.gitkeep
+
+# Generated results
+results/*
+!results/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts
+*.joblib
+*.pkl
+*.model
+
+# OS
+.DS_Store
+Thumbs.db
