@@ -2,7 +2,7 @@
 
 A reproducible notebook-based experiment for binary network intrusion detection using the **NF-ToN-IoT V2** dataset. The project adapts the original Grey Wolf Optimization (GWO) / binary GWO feature-selection approach to the NF-ToN-IoT flow dataset and compares a full-training-data **Linear SVM (LinearSVC)** with **Random Forest** using the same MBGWO-selected features.
 
-> **Current deliverable:** one final, self-contained Google Colab/Jupyter notebook. The earlier KDD notebooks, datasets, screenshots, and experiment drafts have been removed from this fork's default branch to keep the submission focused. The original project remains available in the upstream repository linked below.
+> **Current deliverable:** one final Google Colab/Jupyter notebook (the dataset is obtained separately from its official source). The earlier KDD notebooks, datasets, screenshots, and experiment drafts have been removed from this fork's default branch to keep the submission focused. The original project remains available in the upstream repository linked below.
 
 ## Open the final notebook
 
